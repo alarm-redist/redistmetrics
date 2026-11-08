@@ -40,11 +40,11 @@ test_that("comp_edges_rem works", {
 
 test_that("comp_frac_kept works", {
   a <- comp_frac_kept(nh$r_2020, shp = nh, adj = nh$adj)
-  e <- c(0.958475540386803, 0.958475540386803)
+  e <- c(0.916951080773606, 0.916951080773606)
   expect_equal(a, e, tolerance = 1e-4)
 
   a <- comp_frac_kept(nh_m[, 1:2], shp = nh, adj = nh$adj)
-  e <- c(0.957337883959044, 0.957337883959044, 0.958475540386803, 0.958475540386803)
+  e <- c(0.914675767918088, 0.914675767918088, 0.916951080773606, 0.916951080773606)
   expect_equal(a, e, tolerance = 1e-4)
 })
 

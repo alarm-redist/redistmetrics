@@ -697,7 +697,7 @@ comp_frac_kept <- function(plans, shp, adj) {
       '{.arg adj} missing and {.arg shp} is not a {.cls redist_map}.'
     )
   }
-  n_edge <- length(unlist(adj))
+  n_edge <- length(unlist(adj)) / 2
 
   rep(
     1 - (n_removed(g = adj, districts = plans, n_distr = nd) / n_edge),
