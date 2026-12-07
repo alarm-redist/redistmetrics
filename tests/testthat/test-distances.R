@@ -15,7 +15,7 @@ test_that("dist_man works", {
 
   a <- dist_man(nh_m[, 1:2])
   e <- structure(c(0, 76, 76, 0),
-                 .Dim = c(2L, 2L), .Dimnames = list(NULL, NULL))
+                 dim = c(2L, 2L), dimnames = list(NULL, NULL))
   expect_equal(a, e, tolerance = 1e-4)
 })
 
@@ -26,7 +26,7 @@ test_that("dist_euc works", {
 
   a <- dist_euc(nh_m[, 1:2])
   e <- structure(c(0, 8.71779788708135, 8.71779788708135, 0),
-                 .Dim = c(2L, 2L), .Dimnames = list(NULL, NULL))
+                 dim = c(2L, 2L), dimnames = list(NULL, NULL))
   expect_equal(a, e, tolerance = 1e-4)
 })
 
@@ -37,6 +37,6 @@ test_that("dist_ham works", {
 
   a <- dist_ham(nh_m[, 1:2])
   e <- structure(c(0L, 76L, 76L, 0L),
-                 .Dim = c(2L, 2L), .Dimnames = list(NULL, NULL))
+                 dim = c(2L, 2L), dimnames = list(NULL, NULL))
   expect_equal(a, e, tolerance = 1e-4)
 })
